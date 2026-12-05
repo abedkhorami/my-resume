@@ -1,71 +1,33 @@
-# **Mohammad Abed Khorami**
-**Aspiring Software Engineer · C# / .NET Developer**  
-Toronto, ON  
-Portfolio: https://abedkhorami.ca  
-GitHub: https://github.com/abedkhorami  
-LinkedIn: https://linkedin.com/in/abedkhorami
+# Mohammad Abed Khorami
 
----
+**Software & AI Developer | Founder of MAK Labs**  
+Toronto, Ontario, Canada
 
-## **About Me**
-I am an aspiring software engineer with hands-on experience in C#, ASP.NET MVC, and Entity Framework.  
-I enjoy building clean, structured, and user-focused applications.  
-My background in UI/UX design and media also helps me create well-designed and user-friendly interfaces.
+[Portfolio](https://abedkhorami.ca) · [MAK Labs](https://maklabs.ca) · [GitHub](https://github.com/abedkhorami)
 
-I am currently expanding my skills in:
-- C# & .NET Framework
-- ASP.NET MVC
-- SQL Server + Entity Framework
-- Object-Oriented Programming  
-- Software architecture & clean code principles
+I develop native mobile applications, web platforms, interactive software and applied AI solutions, combining software development with a background in creative direction and product design.
 
-You can also view my design and media portfolio at: **https://abedkhorami.ca**
+## Engineering portfolio
 
----
+| Project | Focus |
+| --- | --- |
+| Package Express | Interactive logistics and educational quote calculation |
+| Smart Auto Insurance | Explainable educational quote rules and interface design |
+| StudentOS | Student management prototype and database foundations |
+| Music Spotlight Hub | Music discovery and accessible frontend interaction |
+| C# Engineering Lab | Interactive programming education |
+| ISNA Canada Assistant | Domain-specific retrieval and conversational AI |
 
-## **Projects**
+These projects include private repositories and experimental prototypes; source access and production readiness vary.
 
-### **1. Car Insurance Web Application**  
-**Technologies:** C#, ASP.NET MVC, Entity Framework 6, SQL Server  
+## Current product development
 
-A complete MVC web application that allows users to enter personal and vehicle information to generate a monthly insurance quote.
+Daily Dhikr (native mobile and knowledge retrieval), Poster Studio (creative software), BaraKart (commerce), LumenEdit (video editing), and Swarmlord (game development).
 
-**Features**
-- Quote calculation based on business rules  
-- Full CRUD operations  
-- Admin dashboard to view all quotes  
-- Server-side validation  
-- Entity Framework for data storage  
+## Technical focus
 
-**Repository:** https://github.com/abedkhorami/CarInsurance
+Swift / SwiftUI, Kotlin / Compose, Python, JavaScript / TypeScript, React / Next.js, C# / .NET, SQL, APIs, Git, UI/UX, applied AI and automation. Experience levels vary across these technologies.
 
----
+Open to software development, mobile, web and applied AI opportunities in Canada and remote collaboration.
 
-### **2. NFL Stats Application**  
-**Technologies:** C#, ASP.NET MVC, Entity Framework (Code First), SQL Server  
-
-A data-driven application built to store and display football statistics for analytics and fantasy football insights.
-
-**Features**
-- Code First database structure  
-- Organized player/team stats  
-- Clean MVC architecture  
-- Scalable system for adding future features  
-
-**Repository:** https://github.com/abedkhorami/NFLStats
-
----
-
-## **Skills**
-- **Languages:** C#, SQL  
-- **Frameworks:** .NET Framework, ASP.NET MVC, Entity Framework  
-- **Tools:** Visual Studio, Git & GitHub  
-- **Core Skills:** OOP, LINQ, MVC architecture, debugging, clean code  
-
----
-
-## **Contact**
-📧 Email: abed.khorami@gmail.com 
-🌐 Portfolio: https://abedkhorami.ca  
-🐙 GitHub: https://github.com/abedkhorami  
-🔗 LinkedIn: https://linkedin.com/in/abedkhorami
+Contact: [abed.khorami@gmail.com](mailto:abed.khorami@gmail.com)
